@@ -17,14 +17,14 @@ from email.message import EmailMessage
 # --- Configuration globale ---
 
 EMAIL_ADMIN = [
-    "fakri.abdou@epf.fr",
-    "nikola-brian.charvet@epf.fr"
+    "fakri.abdou@epfedu.fr",
+    "nikola-brian.charvet@epfedu.fr"
 ]
 
 SMTP_SERVEUR = "smtp.office365.com"
 SMTP_PORT = 587
 
-EMAIL_EXPEDITEUR = "nikola-brian.charvet@epf.fr"
+EMAIL_EXPEDITEUR = "nikola-brian.charvet@epfedu.fr"
 EMAIL_PASSWORD = os.getenv("SMTP_PASSWORD")
 
 FICHIER_LOG = "backup.log"
