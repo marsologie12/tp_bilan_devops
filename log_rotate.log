@@ -1,0 +1,6 @@
+2026-12-10 08:29:52 [INFO] Démarrage rotation dans 'tests/logs' (Rétention: 180j | Taille max: 50M).
+2026-12-10 08:29:53 [INFO] Rotation effectuée : 'application.log' -> 'application.log.20261210_082952.gz'
+2026-12-10 08:29:53 [INFO] Terminé. Rotations : 1 | Purges âge : 0 | Purges taille : 0.
+2026-12-10 08:32:06 [INFO] Démarrage rotation dans 'tests/logs' (Rétention: 180j | Taille max: 50M).
+2026-12-10 08:32:06 [INFO] Archive supprimée (âge > 180j) : 'ancien.log.20260101_080000.gz'
+2026-12-10 08:32:06 [INFO] Terminé. Rotations : 0 | Purges âge : 1 | Purges taille : 0.

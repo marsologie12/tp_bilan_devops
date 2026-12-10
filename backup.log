@@ -1,0 +1,22 @@
+2026-12-10 08:21:25 [INFO] Démarrage de la sauvegarde de 'test/sauvegardes' vers 'test/archives'.
+2026-12-10 08:21:25 [ERROR] Échec de la sauvegarde de 'test/sauvegardes' : Le chemin source 'test/sauvegardes' n'existe pas.
+2026-12-10 08:22:29 [INFO] Démarrage de la sauvegarde de 'tests/sauvegardes' vers 'archives'.
+2026-12-10 08:22:29 [INFO] Sauvegarde réussie. Archive générée : /home/mars/tp_bilan_devops/archives/backup_sauvegardes_20261210_082229.tar.gz
+2026-12-10 08:24:55 [INFO] Démarrage de la sauvegarde de 'dossier_inexistant' vers 'tests/sauvegardes'.
+2026-12-10 08:24:55 [ERROR] Échec de la sauvegarde de 'dossier_inexistant' : Le chemin source 'dossier_inexistant' n'existe pas.
+2026-12-10 08:39:10 [INFO] Démarrage de la sauvegarde de 'tests/sauvegardes' vers 'archives'.
+2026-12-10 08:39:10 [INFO] Sauvegarde réussie. Archive générée : /home/mars/tp_bilan_devops/archives/backup_sauvegardes_20261210_083910.tar.gz
+2026-12-10 08:42:45 [INFO] Démarrage de la sauvegarde de 'tests/sauvegardes' vers 'archives'.
+2026-12-10 08:42:45 [INFO] Sauvegarde réussie. Archive générée : /home/mars/tp_bilan_devops/archives/backup_sauvegardes_20261210_084245.tar.gz
+2026-12-10 08:44:58 [INFO] Démarrage de la sauvegarde de 'tests/sauvegardes' vers 'archives'.
+2026-12-10 08:44:58 [INFO] Sauvegarde réussie. Archive générée : /home/mars/tp_bilan_devops/archives/backup_sauvegardes_20261210_084458.tar.gz
+2026-12-10 08:48:09 [INFO] Démarrage de la sauvegarde de 'tests/sauvegardes' vers 'archives'.
+2026-12-10 08:48:09 [INFO] Sauvegarde réussie. Archive générée : /home/mars/tp_bilan_devops/archives/backup_sauvegardes_20261210_084809.tar.gz
+2026-12-10 08:48:27 [INFO] Démarrage de la sauvegarde de 'tests/inexistant' vers 'archives'.
+2026-12-10 08:48:27 [ERROR] Échec de la sauvegarde de 'tests/inexistant' : Le chemin source 'tests/inexistant' n'existe pas.
+2026-12-10 08:48:34 [INFO] Démarrage de la sauvegarde de 'tests/dossier_inexistant' vers 'archives'.
+2026-12-10 08:48:34 [ERROR] Échec de la sauvegarde de 'tests/dossier_inexistant' : Le chemin source 'tests/dossier_inexistant' n'existe pas.
+2026-12-10 08:50:51 [INFO] Démarrage de la sauvegarde de 'tests/sauvegardes' vers 'archives'.
+2026-12-10 08:50:51 [INFO] Sauvegarde réussie. Archive générée : /home/mars/tp_bilan_devops/archives/backup_sauvegardes_20261210_085051.tar.gz
+2026-12-10 08:51:53 [INFO] Démarrage de la sauvegarde de 'tests/sauvegardes' vers 'archives'.
+2026-12-10 08:51:53 [INFO] Sauvegarde réussie. Archive générée : /home/mars/tp_bilan_devops/archives/backup_sauvegardes_20261210_085153.tar.gz

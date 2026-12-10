@@ -7,7 +7,7 @@ SEUIL=80
 LOG="$(dirname "$0")/../logs/alertes_disque.log"
 
 # Creation du dossier de logs si necessaire
-mkdir -p "$(dirname "$LOG")" || exit 1
+touch "$LOG" || exit 1
 
 # Affichage de l'espace disque
 df -h
