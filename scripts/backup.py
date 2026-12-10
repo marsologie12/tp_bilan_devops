@@ -9,7 +9,7 @@ import sys
 from datetime import datetime
 
 # --- Configuration globale ---
-EMAIL_ADMIN = ["fakri@epf.fr","nikola@epf.fr"]
+EMAIL_ADMIN = ["fakri.abdou@epf.fr","nikola-brian.charvet@epf.fr"]
 FICHIER_LOG = "backup.log"
 
 # Configuration du système de logs (fichier + console)
