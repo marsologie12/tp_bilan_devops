@@ -26,8 +26,8 @@ logging.basicConfig(
 
 def envoyer_email(sujet: str, message: str) -> None:
     """Simule l'envoi d'un e-mail de notification à l'administrateur."""
-    destinataires = ", ".join(EMALS\ADMIN)
-    logging.info(f"Envoi de la notification par e-mail à {EMAIL_ADMIN}...")
+    destinataires = ", ".join(EMAIL_ADMIN)
+    print(f"À      : {destinataires}")
     print("\n--- E-MAIL SIMULÉ ---")
     print(f"À      : {EMAIL_ADMIN}")
     print(f"Sujet  : {sujet}")
