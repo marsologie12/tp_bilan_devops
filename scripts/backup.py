@@ -17,7 +17,7 @@ from email.message import EmailMessage
 # --- Configuration globale ---
 
 EMAIL_ADMIN = [
-    "fakri.abdou@epfedu.fr",
+    "nikolacharvet95@gmail.com",
     "nikola-brian.charvet@epfedu.fr"
 ]
 
